@@ -24,9 +24,9 @@ When you run minibug at boot, you can download S records with the L command. But
 
 followed by the G command, in this case run a loaded program in NVRAM that starts at $8000.
 
+## Memory Map
 Memory is a little bit complex on the 6303Y, and the circuit adds a few features. The overall memory map is a result of the design goal of trying to limit the number of "glue" logic IC's, and still provide as many options as possible.
 
-## Memory Map
 * 0000-0027 MCU internal control registers
 * 0028-003F volatile SRAM U4 24 bytes
 * 0040-013F MCU internal RAM
