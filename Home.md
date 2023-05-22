@@ -47,4 +47,9 @@ Following that, are the two memory areas determined by the partially decoded bus
 
 The boot EEPROM is located in high memory to accommodate the hardware vector table. Boot code is installed just below the table, and it is expected that any additional firmware be installed below that, in the lower part of the EEPROM memory map. With the write protect jumper in the "1" position, the EEPROM functions as ROM only, but can be written in place by software if the jumper is changed to "0".
 
+Note that there are three possible bus interfacing methods when attaching new bus devices:
+1. Use BSEL* or IOSEL* provided on the bus connector that you are using. This will locate the device at the base address of the bus select, and address lines can further decode the device as required.
+2. Use the unassigned space. The device decodes some address range inside the unassigned space, and just uses it.
+3. Decodes any address range in memory, and pulls the common collector bus signal DIS* low. This will disable and over-ride any devices in the upper 32k address space from $8000 to $FFFF. In other words, its memory footprint will simply replace whatever is otherwise normally addressed in that space.
+
 
