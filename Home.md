@@ -26,15 +26,15 @@ Memory is a little bit complex on the 6303Y, and the circuit adds a few features
 
 Here is the memory map:
 
-0000-0027 internal control registers
-0028-003F volatile SRAM U4 24 bytes
-0040-013F internal RAM
-0140-7FFF volatile SRAM U4 32k
-8000-BFFF NVRAM bank 0/1 U3 16k
-C000-CFFF not assigned 4K
-D000-D7FF main bus select 2K
-D800-DFFF I/O bus select 2K
-E000-FFFF EEPROM 8K
+* 0000-0027 internal control registers
+* 0028-003F volatile SRAM U4 24 bytes
+* 0040-013F internal RAM
+* 0140-7FFF volatile SRAM U4 32k
+* 8000-BFFF NVRAM bank 0/1 U3 16k
+* C000-CFFF not assigned 4K
+* D000-D7FF main bus select 2K
+* D800-DFFF I/O bus select 2K
+* E000-FFFF EEPROM 8K
 
 The boot EEPROM is located in high memory to accommodate the hardware vector table. Boot code is installed just below the table, and it is expected that any additional firmware be installed below that, in the lower part of the EEPROM memory map. With the write protect jumper in the "1" position, the EEPROM functions as ROM only, but can be written in place by software if the jumper is changed to "0".
 
