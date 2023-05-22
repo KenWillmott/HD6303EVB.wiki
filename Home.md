@@ -1,5 +1,6 @@
 Welcome to the HD6303EVB wiki!
 
+### General
 The HD6303Y Evaluation board is a small, but substantial and expandable HD6303 system. Here is a photo of the completed board:
 
 ![board image](https://github.com/KenWillmott/HD6303EVB/blob/main/HDEVB-SN002.jpg)
@@ -10,6 +11,7 @@ This project is very new. If you are interested in building it, or something lik
 
 Disclaimer - I can not vouch for the security of any site. However it appears safe.
 
+### Monitor Program
 Source code and a binary image are provided for the monitor program, Kbug. It is a superset of Motorola's Minibug, so the G, M, L, and P commands work as explained in the Motorola documentation for Mikbug/Minibug. Two new commands were added, W and X. W (write) is provided in order to safely write control registers that might be disturbed by reading first, such as those that contain self clearing flag bits. X command calls the code at $8000 as a subroutine, allowing the called program to return to the monitor, with an RTS instruction.
 
 At start up, the monitor runs on the serial port, at 115200 baud, 8 data bits, no parity, 1 stop bit.
@@ -25,7 +27,6 @@ followed by the G command, in this case run a loaded program in NVRAM that start
 Memory is a little bit complex on the 6303Y, and the circuit adds a few features. The overall memory map is a result of the design goal of trying to limit the number of "glue" logic IC's, and still provide as many options as possible.
 
 ## Memory Map
-
 * 0000-0027 MCU internal control registers
 * 0028-003F volatile SRAM U4 24 bytes
 * 0040-013F MCU internal RAM
