@@ -5,10 +5,10 @@ The HD6303Y Evaluation board is a small, but substantial and expandable HD6303 s
 
 ![board image](https://github.com/KenWillmott/HD6303EVB/blob/main/HDEVB-SN002.jpg)
 
-This project is very new. If you are interested in building it, or something like it, you can download the Hitachi 6301/3 handbook:
+This project is very new. In the interests of launching it quickly, the updates to this site will be ongoing and without version control and so forth. When there is sufficient information online, I will begin making more organized.
 
+If you are interested in building it, or something like it, you can download the Hitachi 6301/3 handbook:
 [hd6301-3_handbook](https://www.jaapsch.net/psion/pdffiles/hd6301-3_handbook.pdf)
-
 Disclaimer - I can not vouch for the security of any site. However it appears safe.
 
 ### Monitor Program
