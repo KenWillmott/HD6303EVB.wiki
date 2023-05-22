@@ -24,7 +24,7 @@ followed by the G command, in this case run a loaded program in NVRAM that start
 
 Memory is a little bit complex on the 6303Y, and the circuit adds a few features. The overall memory map is a result of the design goal of trying to limit the number of "glue" logic IC's, and still provide as many options as possible.
 
-Here is the memory map:
+## Memory Map
 
 * 0000-0027 MCU internal control registers
 * 0028-003F volatile SRAM U4 24 bytes
