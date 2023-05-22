@@ -14,7 +14,7 @@ Disclaimer - I can not vouch for the security of any site. However it appears sa
 ### Monitor Program
 Source code and a binary image are provided for the monitor program, Kbug. It is a superset of Motorola's Minibug, so the G, M, L, and P commands work as explained in the Motorola documentation for Mikbug/Minibug. Two new commands were added, W and X. W (write) is provided in order to safely write control registers that might be disturbed by reading first, such as those that contain self clearing flag bits. X command calls the code at $8000 as a subroutine, allowing the called program to return to the monitor, with an RTS instruction.
 
-At start up, the monitor runs on the serial port, at 115200 baud, 8 data bits, no parity, 1 stop bit.
+At start up, the monitor runs on the serial port, at 115200 baud, 8 data bits, no parity, 1 stop bit. Note that it uses upper case only for commands.
 
 When you run minibug at boot, you can download S records with the L command. But it is less obvious how to run them. You can modify the program counter like this:
 ``P 01 FE AF FE 01 FE BF 01 01``
