@@ -42,7 +42,7 @@ The NVRAM U3 occupies a 16k segment contiguous with U4, so there exists almost 4
 
 The unassigned memory space from $C000-$CFFF can be used by any bus device without any bus contention. Any device on the external bus can decode this space, and just use it to communicate with the CPU.
 
-Following that, are the two memory areas determined by the partially decoded bus selects BSEL* and IOSEL*. The purpose of these, is to simplify the decode circuitry on expansion boards that may be plugged into the main bus or IO bus.
+Following that, are the two memory areas determined by the partially decoded bus selects BSEL* and IOSEL*. The purpose of these, is to simplify the decode circuitry on expansion boards that may be plugged into the main bus or IO bus. These two selects are also logically combined with the CPU E timing signal, optionally simplifying the expansion board decoding, for devices that use "Motorola style" bus interface. Thus, on this board, two such expansion boards can each occupy one of the two bus interface connectors that are provided. The bus design and usage will be explained further down.
 
 The boot EEPROM is located in high memory to accommodate the hardware vector table. Boot code is installed just below the table, and it is expected that any additional firmware be installed below that, in the lower part of the EEPROM memory map. With the write protect jumper in the "1" position, the EEPROM functions as ROM only, but can be written in place by software if the jumper is changed to "0".
 
