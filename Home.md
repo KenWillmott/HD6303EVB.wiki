@@ -50,6 +50,6 @@ The boot EEPROM is located in high memory to accommodate the hardware vector tab
 Note that there are three possible bus interfacing methods when attaching new bus devices:
 1. Use BSEL* or IOSEL* provided on the bus connector that you are using. This will locate the device at the base address of the bus select, and address lines can further decode the device as required.
 2. Use the unassigned space. The device decodes some address range inside the unassigned space, and just uses it.
-3. Decodes any address range in memory, and pulls the common collector bus signal DIS* low. This will disable and over-ride any devices in the upper 32k address space from $8000 to $FFFF. In other words, its memory footprint will simply replace whatever is otherwise normally addressed in that space.
+3. Decodes any address range in memory, and pulls the common collector bus signal DIS* low. This will disable and over-ride any devices in the upper 32k address space from $8000 to $FFFF. In other words, its memory footprint will simply replace whatever is otherwise normally addressed in that space. This feature does not function in the lower half of CPU memory.
 
 
