@@ -24,7 +24,7 @@ When you run minibug at boot, you can download S records with the L command. But
 
 followed by the G command, in this case run a loaded program in NVRAM that starts at $8000.
 
-## Memory Map
+### Memory Map
 Memory is a little bit complex on the 6303Y, and the circuit adds a few features. The overall memory map is a result of the design goal of trying to limit the number of "glue" logic IC's, and still provide as many options as possible.
 
 * 0000-0027 MCU internal control registers
@@ -52,7 +52,7 @@ Note that there are three possible bus interfacing methods when attaching new bu
 2. Use the unassigned space. The device decodes some address range inside the unassigned space, and just uses it.
 3. Decodes any address range in memory, and pulls the common collector bus signal DIS* low. This will disable and over-ride any devices in the upper 32k address space from $8000 to $FFFF. In other words, its memory footprint will simply replace whatever is otherwise normally addressed in that space. This feature does not function in the lower half of CPU memory.
 
-## Expansion Bus
+### Expansion Bus
 
 First and most important, the bus was really designed for MC6809. But I found that it is mostly compatible, so I changed the 6303 design only and not the 6809 bus definition or operation. Any peripheral card that works with this system could also work with a 6809 system and I'd like to pursue that. Having said that, it is probably also possible to use the bus with a 6502 processor for example.
 
