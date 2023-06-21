@@ -34,6 +34,8 @@ The firmware includes some simple utility functions, and is expected to gain mor
 
 Planned expansion of the functions will include:
 
+* interrupt driven serial I/O
+* 6850/6350 ACIA support
 * the 16/32 bit math routines published in the Hitachi user guide
 * a generic millisecond timing function like the Arduino millis() function
 * hardware configuration in EEPROM
