@@ -58,7 +58,7 @@ First and most important, the bus was really designed for MC6809. But I found th
 
 The bus signals and auxiliary signals are available on double in line pin headers. The 40 pin bus is designed so that a 20 pin subset, which also exactly bisects the 40 pin connector, is sufficient to access I/O devices with as many as 32 register addresses. In the case of using the full 40 pin connector, a select line is still available for a peripheral, which however needs the full address bus. For example, a DMA controller.
 
-##Pin layout:
+## Pin layout:
 
 ![pin diagram](https://github.com/KenWillmott/HD6303EVB/blob/main/expansion-pinout-final.jpg)
 
