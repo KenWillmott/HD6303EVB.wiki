@@ -24,6 +24,21 @@ When you run minibug at boot, you can download S records with the L command. But
 
 followed by the G command, in this case run a loaded program in NVRAM that starts at $8000.
 
+## Core Functions
+
+The firmware includes some simple utility functions, and is expected to gain more features in future. At the moment there are the following features:
+
+* Kbug monitor program
+* non-destructive memory test
+* CPU vector jump table initialization
+
+Planned expansion of the functions will include:
+
+* the 16/32 bit math routines published in the Hitachi user guide
+* a generic millisecond timing function like the Arduino millis() function
+* hardware configuration in EEPROM
+* firmware update from serial port
+
 ## Memory Map
 Memory is a little bit complex on the 6303Y, and the circuit adds a few features. The overall memory map is a result of the design goal of trying to limit the number of "glue" logic IC's, and still provide as many options as possible.
 
