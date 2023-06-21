@@ -16,7 +16,7 @@ Source code and a binary image are provided for the monitor program, Kbug. It is
 
 At start up, the monitor runs on the serial port, at 115200 baud, 8 data bits, no parity, 1 stop bit. Note that it uses upper case only for commands.
 
-When you run minibug at boot, you can download S records with the L command. But it is less obvious how to run them. You can modify the program counter like this:
+When you run Kbug at boot, you can download S records with the L command. But it is less obvious how to run them. You can modify the program counter like this:
 ``P 01 FE AF FE 01 FE BF 01 01``
 ``M 0106 FE 80``
 ``M 0107 BF 00``
