@@ -89,7 +89,7 @@ This Evaluation Board provides both a 20 and a 40 pin interface for experimental
 - the main board can provide unique select lines to each board, or multiple connectors can share a single select, with address decoding on the peripheral boards configured to not conflict. There could be a combination of those, such that there were for example, two full 40 pin interfaces, and four peripheral slots, however with only two connector selects.
 - include as many 68xx bus signal protocols as possible
 - allow different available bus arbitration protocols for memory and peripherals
-- no use of programmable logic, e.g. PLA's, only a minimal set of MSI logic IC's
+- no use of programmable logic, e.g. PLA's, only a minimal set of 74HC series logic IC's
 
 In this way, different main boards could utilize whichever connectors were needed, and use the addressing as required by the peripheral boards. If a peripheral board shares a select line with another board, it must coordinate addresses in order to avoid a bus conflict. For that reason, it is most convenient when the main board provides the individual connector select line. This board provides two.
 
