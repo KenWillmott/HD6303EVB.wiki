@@ -24,6 +24,8 @@ When you run Kbug at boot, you can download S records with the L command. But it
 
 followed by the G command, in this case run a loaded program in NVRAM that starts at $8000. This is possible because the way the G command works, is a fixed memory area in low RAM is allocated as a simulation of the stack contents that would occur after an interrupt call. Thus executing an RTI instruction begins a new execution using all the registers that are stored in the RAM locations.
 
+For simple convenience during initial development, it was easier to assign an arbitrary address to respond to an X command and just assemble all test programs to begin execution at that common address. 
+
 ## Core Functions
 
 The firmware includes some simple utility functions, and is expected to gain more features in future. At the moment there are the following features:
