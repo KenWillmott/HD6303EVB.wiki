@@ -22,7 +22,7 @@ When you run Kbug at boot, you can download S records with the L command. But it
 ``M 0107 BF 00``
 ``P 01 FE AF FE 01 80 00 01 01``
 
-followed by the G command, in this case run a loaded program in NVRAM that starts at $8000.
+followed by the G command, in this case run a loaded program in NVRAM that starts at $8000. This is possible because the way the G command works, is a fixed memory area in low RAM is allocated as a simulation of the stack contents that would occur after an interrupt call. Thus executing an RTI instruction begins a new execution using all the registers that are stored in the RAM locations.
 
 ## Core Functions
 
