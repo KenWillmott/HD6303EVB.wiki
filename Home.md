@@ -81,7 +81,7 @@ The bus signals and auxiliary signals are available on double in line pin header
 
 The bus accommodates a range of interface techniques, since it provides complete 6809 compatible bus signals and also fully decoded select and timing signals. This allows a certain number of peripheral boards to share the same main board select logic circuits, reducing the overall system parts count by concentrating most of them on the main board. In that case, most of the select logic can be shared by the peripherals.
 
-### Pin layout:
+### Pin Layout
 
 ![pin diagram](https://github.com/KenWillmott/HD6303EVB/blob/main/expansion-pinout-final.jpg)
 
