@@ -33,12 +33,12 @@ The firmware includes some simple utility functions, and is expected to gain mor
 * Kbug monitor program
 * non-destructive memory test
 * CPU vector jump table initialization
+* the 16/32 bit math routines published in the Hitachi user guide
 
 Planned expansion of the functions will include:
 
 * interrupt driven serial I/O
 * 6850/6350 ACIA support
-* the 16/32 bit math routines published in the Hitachi user guide
 * a generic millisecond timing function like the Arduino millis() function
 * hardware configuration in EEPROM
 * firmware update from serial port
